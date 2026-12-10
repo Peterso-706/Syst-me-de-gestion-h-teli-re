@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <!-- 1. Encodage -->
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <!-- 2. VIEWPORT — LA balise #1 pour le responsive -->
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover"
+    />
+
+    <!-- 3. Couleur de la barre d'adresse (mobile) -->
+    <meta name="theme-color" content="#111c2d" />
+    <meta name="msapplication-navbutton-color" content="#111c2d" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+    <!-- 4. PWA / Ajout à l'écran d'accueil -->
+    <meta name="application-name" content="SGH Admin" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="SGH Admin" />
+    <meta name="mobile-web-app-capable" content="yes" />
+
+    <!-- 5. SEO -->
+    <meta
+      name="description"
+      content="Système de gestion hôtelière — administration (SGH). Interface responsive pour mobile, tablette et ordinateur."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+
+    <!-- 6. Détection automatique (évite liens téléphoniques intempestifs) -->
+    <meta name="format-detection" content="telephone=no, address=no, email=no, date=no" />
+    <meta name="HandheldFriendly" content="true" />
+    <meta name="MobileOptimized" content="width" />
+
+    <!-- 7. Préconnexion aux ressources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- 8. Police Inter -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- 9. Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- 10. Titre -->
+    <title>Administration — Système de gestion hôtelière</title>
+  </head>
+
+  <body>
+    <div id="root"></div>
+
+    <noscript>
+      <div style="padding: 2rem; font-family: system-ui, sans-serif; text-align: center">
+        <h1>JavaScript est requis</h1>
+        <p>Cette application nécessite JavaScript pour fonctionner.</p>
+      </div>
+    </noscript>
+
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

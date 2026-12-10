@@ -1,0 +1,44 @@
+# Local environment and credentials
+**/.env
+**/.env.*
+!**/.env.example
+**/local.properties
+**/*.pem
+**/*.key
+**/*.p12
+**/*.jks
+**/*.keystore
+
+# Dependencies, caches, and generated files
+**/venv/
+**/.venv/
+**/node_modules/
+**/.dart_tool/
+**/.pytest_cache/
+**/__pycache__/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.gradle/
+**/.kotlin/
+**/.idea/
+**/.widget_preview/
+**/build/
+**/dist/
+**/coverage/
+**/.flutter-plugins-dependencies
+**/Generated.xcconfig
+**/*.py[cod]
+**/*.log
+**/*.sqlite
+**/*.sqlite3
+**/*.db
+**/*.apk
+**/*.aab
+**/*.class
+**/*.iml
+**/*.tsbuildinfo
+**/*.egg-info/
+**/.DS_Store
+
+# Local design-tool workspace metadata
+.kombai/
